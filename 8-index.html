@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>وِرد — أذكارك اليومية</title>
+<meta name="description" content="أذكار الصباح والمساء والنوم، بعداد يحفظ مكانك ومصدر لكل ذكر. تعمل بدون إنترنت.">
+<meta name="theme-color" content="#14110F">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="وِرد">
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar" id="topbar">
+    <button class="iconbtn" id="backBtn" type="button" aria-label="رجوع" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="brand" id="brand">
+      <span class="brand__name">وِرد</span>
+      <span class="brand__tag">أذكارك اليومية</span>
+    </div>
+    <div class="topbar__actions">
+      <button class="iconbtn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي">
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4a8.5 8.5 0 1010.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <button class="iconbtn" id="settingsBtn" type="button" aria-label="الإعدادات">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M19.4 13.5a7.6 7.6 0 000-3l1.8-1.4-1.9-3.3-2.2.9a7.7 7.7 0 00-2.6-1.5L14.1 3H9.9l-.4 2.2a7.7 7.7 0 00-2.6 1.5l-2.2-.9-1.9 3.3 1.8 1.4a7.6 7.6 0 000 3l-1.8 1.4 1.9 3.3 2.2-.9a7.7 7.7 0 002.6 1.5l.4 2.2h4.2l.4-2.2a7.7 7.7 0 002.6-1.5l2.2.9 1.9-3.3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</div>
+<script src="./data.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
